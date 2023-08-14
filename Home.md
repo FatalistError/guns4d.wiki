@@ -11,13 +11,13 @@ Here you can look at examples to learn the basics
 [creating guns](https://github.com/FatalError42O/guns4d/wiki/creating-guns)\
 property documentation\
 Sprite_scope class\
-Entity_scope class\
+Entity_scope class
 
 ### ammunition
 
 
 creating magazines\
 creating "clips"\
-creating bullets\
+creating bullets
 
 
