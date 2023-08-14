@@ -8,6 +8,7 @@ The variables in the table you may want to modify are as follows:
 
 `name`name is the string that this gun goes by, it also will be used in the entity, so must follow minetest's naming procedures.\
 `itemstring` itemstring is the string of the item that you must be holding to use the gun. The gun item.\
-`properties` properties is the table containing the true "definition" of the gun, see below for documentation.\
-`consts` consts is for "constants", it's a list of read-only variables for various applications. It can be ignored safely.\
+`properties` properties is the table containing the true "definition" of the gun, see [documentation here](https://github.com/FatalError42O/guns4d/wiki/properties).\
+`consts` consts is for "constants", it's a list of read-only variables for various applications. It can be ignored safely.
+
 
